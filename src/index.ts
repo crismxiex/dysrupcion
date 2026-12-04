@@ -71,7 +71,7 @@ export default {
             response = await handleInitiatives(request, env, ctx);
             break;
           case "/api/events":
-            response = await handleEvents(request);
+            response = await handleEvents(request, env, ctx);
             break;
           case "/api/events/scrape":
             response = await handleScrape(request);
