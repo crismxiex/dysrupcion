@@ -51,8 +51,8 @@ El formulario envía solicitudes a `/api/register`, que las guarda en D1 con est
 notificaciones al equipo requieren `RESEND_API_KEY`; guardar la solicitud no
 depende del envío del correo. La landing consulta `/api/events`, muestra hasta
 tres próximos encuentros y distingue entre una agenda vacía y un error de carga.
-La agenda sigue usando los datos de ejemplo de `src/lib/mock-data.ts`; reemplázalos
-por fechas confirmadas antes de anunciar eventos reales.
+Los encuentros propuestos en `/eventos` se guardan en D1 con estado `pending` y
+aparecen en la agenda cuando el equipo los aprueba en `/admin/`.
 
 Comprobaciones locales:
 
@@ -81,7 +81,7 @@ dysrupcion/
 │   ├── css/design-system.css # Sistema de diseño completo (dark/light mode)
 │   ├── js/
 │   │   ├── layout.js         # Nav y footer compartidos
-│   │   ├── forms.js          # Manejo de formularios
+│   │   ├── ui.js             # Utilidades compartidas de las páginas internas
 │   │   ├── directory.js      # Directorio de miembros
 │   │   ├── initiatives.js    # Board de iniciativas
 │   │   ├── events.js         # Eventos + scraper
